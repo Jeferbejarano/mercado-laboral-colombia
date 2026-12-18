@@ -3,3 +3,4 @@ data/raw/
 .idea/
 .ipynb_checkpoints/
 __pycache__/
+*.db
